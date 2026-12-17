@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https://maps.google.com https://www.google.com https://www.google.com.ar; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Aura Room">
+<meta property="og:title" content="Aura Room · Links">
+<meta property="og:description" content="Cuidarte también es una forma de amor propio. ">
+<meta property="og:url" content="https://github.com/J4mp3/Aura-Room/links/">
+<link rel="canonical" href="https://github.com/J4mp3/Aura-Room/links/">
+<meta property="og:image" content="https://github.com/J4mp3/Aura-Room/links/logo-pagina.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aura Room · Links</title>
+<meta name="description" content="Cuidarte también es una forma de amor propio. ">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Prata&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"><style>
+:root{--os:#000000;--ac:#8C8270;--re:#D6CEBD;--fo:#F4F1EC;--pa:#FAF9F6;--tx:#1B1A18;--su:#767471;--serif:"Prata", Didot, Georgia, serif;--sans:"Lato", system-ui, sans-serif}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{font-family:var(--sans);color:var(--tx);background:var(--fo);-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-wrap:anywhere}
+body.f-degrade{background:linear-gradient(160deg,var(--os),color-mix(in srgb,var(--os) 55%,var(--ac)));color:var(--pa)}
+body.f-oscuro{background:var(--os);color:var(--pa)}
+.fx{position:fixed;inset:-20%;z-index:0;pointer-events:none;overflow:hidden}
+.fx i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;animation:flota 22s ease-in-out infinite alternate}
+.fx i:nth-child(1){width:60vmax;height:60vmax;left:-10%;top:-10%;background:var(--ac)}
+.fx i:nth-child(2){width:45vmax;height:45vmax;right:-8%;top:30%;background:var(--re);animation-duration:28s;opacity:.35}
+.fx i:nth-child(3){width:50vmax;height:50vmax;left:20%;bottom:-25%;background:var(--ac);animation-duration:34s;opacity:.3}
+body.f-claro .fx i{opacity:.22}body.f-oscuro .fx i{opacity:.28}
+@keyframes flota{0%{transform:translate(0,0) scale(1)}50%{transform:translate(6%,4%) scale(1.08)}100%{transform:translate(-4%,8%) scale(.96)}}
+main{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:calc(44px + env(safe-area-inset-top)) 20px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.logo{width:112px;height:112px;border-radius:50%;background:var(--pa);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 14px 40px -12px rgba(0,0,0,.45),0 0 0 4px color-mix(in srgb,var(--pa) 35%,transparent);animation:entraLogo .8s cubic-bezier(.2,.9,.3,1.25) both}
+.logo img{width:100%;height:100%;object-fit:cover}.logo span{font-family:var(--serif);font-size:48px;color:var(--os)}
+@keyframes entraLogo{from{opacity:0;transform:scale(.6)}}
+h1{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.15;margin:18px 0 4px;animation:sube .6s .15s ease both}
+.fr{margin:0 0 6px;opacity:.85;font-size:15.5px;line-height:1.45;max-width:36ch;animation:sube .6s .22s ease both}
+.redes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 6px;animation:sube .6s .3s ease both}
+.redes a{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:inherit;background:color-mix(in srgb,currentColor 12%,transparent);transition:transform .2s,background .2s}
+.redes a:hover{transform:translateY(-3px);background:color-mix(in srgb,currentColor 22%,transparent)}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.bts{width:100%;display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.bt{--r:16px;display:flex;align-items:center;gap:14px;min-height:62px;padding:10px 16px 10px 10px;border-radius:var(--r);text-decoration:none;font-weight:700;font-size:15.5px;text-align:left;animation:sube .55s calc(.35s + var(--i) * .07s) cubic-bezier(.2,.8,.3,1) both;transition:transform .2s,box-shadow .2s,background .2s}
+body.b-pildora .bt{--r:999px}body.b-rectos .bt{--r:6px}
+.bt .ic{width:42px;height:42px;border-radius:calc(var(--r) - 4px);display:flex;align-items:center;justify-content:center;flex:none}
+body.b-pildora .bt .ic{border-radius:50%}
+.bt .tx{flex:1;min-width:0}
+.bt > svg:last-child{width:18px;height:18px;opacity:.5;transition:transform .2s,opacity .2s}
+.bt:hover{transform:translateY(-2px)}.bt:hover > svg:last-child{transform:translateX(3px);opacity:.9}.bt:active{transform:scale(.98)}
+.e-tarjeta .bt{background:var(--pa);color:var(--tx);box-shadow:0 10px 28px -14px rgba(0,0,0,.45)}
+.e-tarjeta .bt .ic{background:color-mix(in srgb,var(--ac) 14%,var(--pa));color:var(--ac)}
+.e-solido .bt{background:var(--ac);color:var(--pa);box-shadow:0 10px 26px -12px color-mix(in srgb,var(--ac) 80%,transparent)}
+.e-solido .bt .ic{background:color-mix(in srgb,var(--pa) 18%,transparent)}
+.e-contorno .bt{background:transparent;color:inherit;border:1.5px solid color-mix(in srgb,currentColor 45%,transparent)}
+.e-contorno .bt .ic{background:color-mix(in srgb,currentColor 10%,transparent)}
+.bt.ppal{background:var(--re);color:var(--os);border:0;box-shadow:0 12px 30px -12px color-mix(in srgb,var(--re) 90%,transparent)}
+.bt.ppal .ic{background:color-mix(in srgb,var(--os) 12%,transparent);color:var(--os);animation:late 2.6s 1.4s ease-in-out infinite}
+@keyframes late{0%,70%,100%{transform:scale(1)}80%{transform:scale(1.12)}90%{transform:scale(.96)}}
+@keyframes sube{from{opacity:0;transform:translateY(14px)}}
+.comp{margin-top:22px;display:inline-flex;align-items:center;gap:8px;border:0;background:color-mix(in srgb,currentColor 10%,transparent);color:inherit;font:inherit;font-weight:600;font-size:14px;padding:10px 16px;border-radius:999px;cursor:pointer}
+.comp svg{width:18px;height:18px}.comp.ok{background:color-mix(in srgb,var(--re) 60%,transparent)}
+.vacio{opacity:.7}
+footer{margin-top:26px;font-size:12.5px;opacity:.7}footer a{color:inherit}
+:focus-visible{outline:2px solid var(--re);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+</head>
+<body class="e-tarjeta f-degrade b-redondeados">
+<div class="fx" aria-hidden="true"><i></i><i></i><i></i></div>
+<main>
+<div class="logo"><img src="logo-pagina.png" alt="Aura Room"></div>
+<h1>Aura Room</h1>
+<p class="fr">Cuidarte también es una forma de amor propio. </p>
+<nav class="redes" aria-label="Redes"><a href="https://www.instagram.com/auraroom11/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></a><a href="https://wa.me/5491161042905" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10c.5 2 2 3.5 4 4l1.2-1.2 2 .8-.4 1.8c-3.5.3-7.6-3.8-7.3-7.3L10.3 8l.8 2z"/></svg></a></nav>
+<div class="bts"><a class="bt ppal" style="--i:0" href="https://wa.me/5491161042905" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10c.5 2 2 3.5 4 4l1.2-1.2 2 .8-.4 1.8c-3.5.3-7.6-3.8-7.3-7.3L10.3 8l.8 2z"/></svg></span><span class="tx">Contactanos</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a class="bt" style="--i:1" href="../web/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span><span class="tx">Conocé nuestra web</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a class="bt" style="--i:2" href="../menu/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></span><span class="tx">Ver los servicios</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a class="bt" style="--i:3" href="../tarjeta/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8" cy="12" r="2"/><path d="M13 10h5M13 14h3"/></svg></span><span class="tx">Sumate a la tarjeta de sellos</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a class="bt" style="--i:4" href="https://www.google.com/maps/search/?api=1&amp;query=Pablo%20Lamberti%201250" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="tx">Cómo llegar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div>
+<button type="button" class="comp" id="comp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Compartir</button>
+<footer>Hecho por <a href="https://www.instagram.com/nuv.ear/" target="_blank" rel="noopener">Nuv.ear</a></footer>
+</main>
+<script>(function(){var b=document.getElementById("comp");if(!b)return;b.onclick=function(){var u=location.href.split("#")[0];if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){});}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.classList.add("ok");b.lastChild.textContent="Link copiado";setTimeout(function(){b.classList.remove("ok");b.lastChild.textContent="Compartir";},1800);});}};})();</script>
+</body>
+</html>

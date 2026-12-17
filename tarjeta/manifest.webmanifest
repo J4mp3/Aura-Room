@@ -1,6 +1,7 @@
 {
-  "name": "Tarjeta Aura Room · Aura Room",
-  "short_name": "Tarjeta Aura R",
+  "id": "/tarjeta-tf_auraroom_99g3",
+  "name": "Tarjeta de cliente · Aura Room",
+  "short_name": "Aura Room",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

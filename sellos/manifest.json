@@ -1,6 +1,7 @@
 {
+  "id": "/sellos-tf_auraroom_99g3",
   "name": "Sellos · Aura Room",
-  "short_name": "Sellos Aura Ro",
+  "short_name": "Sellos Aura Room",
   "lang": "es",
   "start_url": "./",
   "scope": "./",

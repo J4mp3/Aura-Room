@@ -1,15 +1,22 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https://maps.google.com https://www.google.com https://www.google.com.ar; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Aura Room">
+<meta property="og:title" content="Aura Room">
+<meta property="og:url" content="https://github.com/J4mp3/Aura-Room/"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aura Room</title>
 <meta name="robots" content="noindex">
-<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#F4F2EF;color:#2A2522}main{text-align:center;padding:24px}h1{font-size:22px;margin:0 0 16px}a{display:block;margin:8px auto;padding:11px 18px;border-radius:12px;background:#2A2522;color:#fff;text-decoration:none;font-weight:600;max-width:240px}p{color:#7A716B;font-size:13px;margin-top:22px}</style>
-</head><body><main><h1>Aura Room</h1><a href="tarjeta/">Tarjeta de fidelidad</a><p>Diseño por @ramenriquelme</p></main>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#F4F2EF;color:#2A2522}main{text-align:center;padding:24px}h1{font-size:22px;margin:0 0 16px}main>a{display:block;margin:8px auto;padding:11px 18px;border-radius:12px;background:#2A2522;color:#fff;text-decoration:none;font-weight:600;max-width:240px}p{color:#7A716B;font-size:13px;margin-top:22px}p a{color:inherit;font-weight:600}</style>
+</head><body><main><h1>Aura Room</h1><a href="web/">Ver la web</a><a href="menu/">Ver los servicios</a><a href="tarjeta/">Tarjeta de fidelidad</a><p>Hecho por <a href="https://www.instagram.com/nuv.ear/" target="_blank" rel="noopener">Nuv.ear</a></p></main>
 <script>
 (function(){
   if(location.protocol === "file:") return;
   function go(u){ location.replace(u); }
   function hay(u){ return fetch(u, { method: "HEAD", cache: "no-store" }).then(function(r){ return r.ok; }).catch(function(){ return false; }); }
-  hay("web/index.html").then(function(w){ if(w) return go("web/"); return hay("tarjeta/index.html").then(function(t){ go(t ? "tarjeta/" : "app/"); }); });
+  hay("web/index.html").then(function(w){ if(w) return go("web/"); return hay("tarjeta/index.html").then(function(t){ if(t) return go("tarjeta/"); return hay("menu/index.html").then(function(m){ go(m ? "menu/" : "app/"); }); }); });
 })();
 </script>
 </body></html>
